@@ -165,6 +165,7 @@ A small excerpt of the many online tools for XML processing.
 - xmlvalid XML Tools - [Validator](https://xmlvalid.com/validate) (XSD, DTD, RelaxNG and Schematron, in the browser), [Formatter](https://xmlvalid.com/tools/xml-formatter), [XPath tester](https://xmlvalid.com/tools/xpath-tester), [XSL Transformation](https://xmlvalid.com/tools/xslt-transformer), [Difftool](https://xmlvalid.com/tools/xml-diff), [XML to JSON](https://xmlvalid.com/tools/xml-to-json), [XML to CSV](https://xmlvalid.com/tools/xml-to-csv), [XSD Generator](https://xmlvalid.com/tools/xsd-generator), [XML from XSD](https://xmlvalid.com/tools/xsd-to-xml)
 
 <p align="right"><a href="#contents"><b>↥ back to top ↥</b></a></p>
+- [XML Namespace Expanded Name Readback](https://kit.chcbz.net/tools/xml-namespace-expanded-name-readback/) - Resolves an element or attribute QName against supplied namespace bindings locally in the browser.
 
 ## Validation
 
