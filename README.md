@@ -146,6 +146,7 @@ A collection of command-line tools for XML processing.
 - [tidy (libtidy)](http://www.html-tidy.org/) - correct and clean-up HTML and XML documents.
 - [xsltproc (libxslt)](https://gitlab.gnome.org/GNOME/libxslt/-/wikis/home) - XSLT processor for the application of stylesheets to XML documents.
 - [xslint](https://github.com/xslint/xslint) - a linter for XSL/XSLT stylesheets, flagging stylistic, semantic, and logical mistakes with fixes and editor/CI integrations.
+- [einvoice-fields](https://github.com/Aktenfein/einvoice-fields) - a Python CLI that extracts invoice header fields, gross totals and amounts due from UBL and CII XML as JSON.
 
 <p align="right"><a href="#contents"><b>↥ back to top ↥</b></a></p>
 
