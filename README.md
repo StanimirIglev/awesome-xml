@@ -143,6 +143,7 @@ A collection of command-line tools for XML processing.
 - [graphtage](https://github.com/trailofbits/graphtage) - semantically compare and merge tree-like structures.
 - [HTML-XML-utils](https://www.w3.org/Tools/HTML-XML-utils/) - a collection of utilities for XML/HTML manipulation.
 - [Saxon](https://www.saxonica.com/welcome/welcome.xml) - XML processor supporting XSLT 3.0, XQuery 3.1, XPath 3.1, and XSD 1.1. (Note: **only the HE version is free**.)
+- [lemminx-pre-commit-hook](https://github.com/lalten/lemminx-pre-commit-hook) - a pre-commit hook that formats XML files with LemMinX, the formatter of the Red Hat XML extension for VS Code, without needing Java.
 - [tidy (libtidy)](http://www.html-tidy.org/) - correct and clean-up HTML and XML documents.
 - [xsltproc (libxslt)](https://gitlab.gnome.org/GNOME/libxslt/-/wikis/home) - XSLT processor for the application of stylesheets to XML documents.
 - [xslint](https://github.com/xslint/xslint) - a linter for XSL/XSLT stylesheets, flagging stylistic, semantic, and logical mistakes with fixes and editor/CI integrations.
