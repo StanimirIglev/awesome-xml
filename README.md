@@ -137,6 +137,7 @@ A collection of actively developed drafts and community-driven XML-related proje
 A collection of command-line tools for XML processing.
 
 - [xmllint](http://xmlsoft.org/xmllint.html) - a multifaceted XML tool that comes with libxml2.
+- [xmllint-format-hook](https://github.com/lalten/xmllint-format-hook) - a pre-commit hook that formats XML files with xmllint, using prebuilt libxml2 binaries so no system install is needed.
 - [xmlstarlet](http://xmlstar.sourceforge.net/) - a set of utilities for querying, editing, validating, and transforming XML documents.
 - [xq](https://github.com/sibprogrammer/xq) - beautifier and content extractor.
 - [dasel](https://github.com/TomWright/dasel) - query and modify data structures using standard selector strings. Supports XML among others.
