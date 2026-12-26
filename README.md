@@ -358,6 +358,7 @@ Browser-based XML editors (such as under [Browser Extensions](#browser-extension
 - [Adobe Framemaker](https://www.adobe.com/products/framemaker.html)
 - [Oxygen XML Editor](https://www.oxygenxml.com/)
 - [Stylus Studio](https://www.stylusstudio.com/xml/editor/)
+- [XMLBlueprint](https://www.xmlblueprint.com/)
 - [XML ValidatorBuddy](https://www.xml-buddy.com/)
 - [XML Spy](https://www.altova.com/xmlspy-xml-editor)
 - [XMetal Author](https://xmetal.com/content-xmetal-author/)
